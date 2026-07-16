@@ -21,8 +21,9 @@
   ],
   "mcpServers": {
     "context-mode": {
-      "command": "node",
+      "command": "sh",
       "args": [
+        "${CLAUDE_PLUGIN_ROOT}/bin/runtime.sh",
         "${CLAUDE_PLUGIN_ROOT}/start.mjs"
       ]
     }
