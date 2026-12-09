@@ -1,0 +1,8 @@
+{
+  "name": "context-mode",
+  "description": "Pipedrive fork of mksglu/context-mode, a Claude Code plugin that protects the context window; distributed through claude-code-marketplace",
+  "owner": "Developer Productivity",
+  "type": "tool",
+  "status": "released",
+  "region-type": "null"
+}
